@@ -1,4 +1,4 @@
-# Healthcare-transprotation-data-Changsha
+# Healthcare-transportation-data-Changsha
 Five datasets covering geographic profiles of healthcare facilities, transportation infrustructures, 52-day daily COVID-19 cases (Jan 23–Mar 14, 2020) ,population distribution in Changsha, China.
 1) healthcare infrastructures: the geographic distribution of 287 healthcare facilities has been presented with facility name, bed capacity, latitude, longitude, and hierarchical class of each institution.
 2) bus: the spatial locations of 1,645 bus stops has been collected, including the name of each bus stop and its corresponding latitude and longitude coordinates.
